@@ -1,24 +1,25 @@
-# Kriyank Patil — Data Analytics Portfolio
+# Kriyank Patil — Full-Stack Developer Portfolio
 
-A personal, responsive portfolio with an editorial layout, Kriyank’s LinkedIn profile portrait, custom SVG illustrations, and restrained motion. It presents his analytics focus, selected projects, internships, education, and Credly credentials.
+Personal portfolio of Kriyank Patil, a full-stack developer based in Surat, Gujarat, India.
+Live at https://kriyankpatil.github.io
 
-## Open the portfolio
+## Highlights
 
-Open index.html in a modern browser. The site uses plain HTML, CSS, and JavaScript with no build step or JavaScript dependencies. Google Fonts are used when available; local system fonts are the fallback.
+- **Tulsi Villa** — live society-management application at https://www.tulsivillas.in/
+  (Next.js 15, React 19, TypeScript, Prisma, PostgreSQL, Vercel)
+- **Vehicle Vault** — Django vehicle discovery and comparison platform
+- **AI Resume Builder** — Next.js + OpenAI/Groq resume builder with Clerk auth and PDF export
+- **Rule-Based Conversational Assistant** — React/TypeScript + Python document assistant
+- **Gesture Detection** — Python, OpenCV and MediaPipe hand-gesture controls
 
-## Design
+## Stack
 
-The visual direction pairs bold editorial typography and image-led project storytelling with a simple recruiter path through the profile. Custom illustrations describe project scope and process; they are explanatory visuals, not screenshots or project results. The decorative hero art describes an analysis workflow and does not represent a dataset.
+Python, TypeScript, JavaScript, React, Next.js, Django, Node.js, Express.js,
+Prisma ORM, REST APIs, PostgreSQL, MongoDB, SQLite, Supabase, Tailwind CSS,
+OpenAI API, Groq, Jest, Selenium, Git, GitHub, Vercel, Docker.
 
-The motion includes subtle line drawing, a repeating text ribbon, project-art hover states, and scroll reveals. Reduced-motion preferences are respected.
+Also SAP Certified Associate — Data Analyst (SAP Analytics Cloud).
 
-## Included sections
+## Run locally
 
-- Profile introduction and contact links
-- About and analysis approach
-- Vehicle Vault and Rule-Based Expert Chatbot project summaries linked to GitHub
-- Analytics toolkit
-- Internships and a separate education section with the Information Technology diploma and B.E., analytics specialization, SAP Data Analyst training, and Code Unnati foundation course
-- Six Credly badges and verified credential details
-
-Project descriptions reflect the public repository material and supplied certificates. No performance metrics or work results have been invented.
+Open `index.html` in a modern browser. Plain HTML, CSS and JavaScript, no build step.
